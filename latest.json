@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-19T01:54:35.171Z",
+  "updated": "2026-11-28T04:24:45.291Z",
   "posts": [
+    {
+      "title": "Wildberries — интернет-магазин: почему не стоит жить только на нём",
+      "url": "https://blog.mkovalenko-web.ru/posts/wildberries-internet-magazin-pochemu-ne-stoit-zhit-tolko-na-nem.html",
+      "image": "https://blog.mkovalenko-web.ru/og/wildberries-internet-magazin-pochemu-ne-stoit-zhit-tolko-na-nem.png",
+      "category": "Бизнес и клиенты",
+      "categoryClass": "cat-business",
+      "date": "28 нояб. 2026",
+      "excerpt": "Wildberries интернет-магазин для покупателей, но не для вашего бизнеса. Разбираем, зачем селлеру свой сайт, как его устроить и что показать…"
+    },
     {
       "title": "robots.txt в Tilda: как редактировать и что закрыть от роботов",
       "url": "https://blog.mkovalenko-web.ru/posts/robots-txt-v-tilda-kak-redaktirovat-i-chto-zakryt-ot-robotov.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-tools",
       "date": "12 нояб. 2026",
       "excerpt": "Как выбрать хостинг для сайта после сбоя Beget, узнать, где он размещён, и перенести сайт без потерь: чек-лист, порядок действий, ошибки."
-    },
-    {
-      "title": "Аудит юзабилити сайта: что проверяют, цены и когда заказывать",
-      "url": "https://blog.mkovalenko-web.ru/posts/audit-yuzabiliti-sayta-chto-proveryayut-tseny-i-kogda-zakazyvat.html",
-      "image": "https://blog.mkovalenko-web.ru/og/audit-yuzabiliti-sayta-chto-proveryayut-tseny-i-kogda-zakazyvat.png",
-      "category": "UI/UX Практика",
-      "categoryClass": "cat-uiux",
-      "date": "11 нояб. 2026",
-      "excerpt": "Аудит юзабилити сайта: что входит в проверку, сколько он стоит у агентств и когда его стоит заказать. Чек-лист и разбор ошибок из проектов."
     }
   ]
 }
