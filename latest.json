@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-28T04:24:45.291Z",
+  "updated": "2026-11-29T01:16:19.931Z",
   "posts": [
+    {
+      "title": "Бесплатная нейросеть для создания сайта: что выйдет без дизайнера",
+      "url": "https://blog.mkovalenko-web.ru/posts/besplatnaya-neyroset-dlya-sozdaniya-sayta-chto-vyydet-bez-dizaynera.html",
+      "image": "https://blog.mkovalenko-web.ru/og/besplatnaya-neyroset-dlya-sozdaniya-sayta-chto-vyydet-bez-dizaynera.png",
+      "category": "AI в дизайне",
+      "categoryClass": "cat-ai",
+      "date": "29 нояб. 2026",
+      "excerpt": "Что реально даёт бесплатная нейросеть для создания сайта по описанию: сайт-визитка за вечер, где ИИ ошибается и что доработать вручную."
+    },
     {
       "title": "Wildberries — интернет-магазин: почему не стоит жить только на нём",
       "url": "https://blog.mkovalenko-web.ru/posts/wildberries-internet-magazin-pochemu-ne-stoit-zhit-tolko-na-nem.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-business",
       "date": "13 нояб. 2026",
       "excerpt": "Блокировка сайтов в России в 2026 году: как понять, что случилось с вашим сайтом, что делать в первые часы и как не потерять заявки и клиен…"
-    },
-    {
-      "title": "Как выбрать хостинг для сайта после сбоя Beget и не потерять данные",
-      "url": "https://blog.mkovalenko-web.ru/posts/kak-vybrat-hosting-dlya-sayta-posle-sboya-beget-i-ne-poteryat-dannye.html",
-      "image": "https://blog.mkovalenko-web.ru/og/kak-vybrat-hosting-dlya-sayta-posle-sboya-beget-i-ne-poteryat-dannye.png",
-      "category": "Инструменты и сервисы",
-      "categoryClass": "cat-tools",
-      "date": "12 нояб. 2026",
-      "excerpt": "Как выбрать хостинг для сайта после сбоя Beget, узнать, где он размещён, и перенести сайт без потерь: чек-лист, порядок действий, ошибки."
     }
   ]
 }
