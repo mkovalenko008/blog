@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-29T01:16:19.931Z",
+  "updated": "2026-11-30T01:57:45.340Z",
   "posts": [
+    {
+      "title": "Дизайн мобильного приложения в Figma: с чего начать и где брать референсы",
+      "url": "https://blog.mkovalenko-web.ru/posts/dizayn-mobilnogo-prilozheniya-v-figma-s-chego-nachat-i-gde-brat-referensy.html",
+      "image": "https://blog.mkovalenko-web.ru/og/dizayn-mobilnogo-prilozheniya-v-figma-s-chego-nachat-i-gde-brat-referensy.png",
+      "category": "UI/UX Практика",
+      "categoryClass": "cat-uiux",
+      "date": "30 нояб. 2026",
+      "excerpt": "Как сделать дизайн мобильного приложения в Figma: пошаговый план, где искать референсы и примеры, как организовать файл и не запутаться в э…"
+    },
     {
       "title": "Бесплатная нейросеть для создания сайта: что выйдет без дизайнера",
       "url": "https://blog.mkovalenko-web.ru/posts/besplatnaya-neyroset-dlya-sozdaniya-sayta-chto-vyydet-bez-dizaynera.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-ai",
       "date": "17 нояб. 2026",
       "excerpt": "Как сделать редизайн сайта с помощью ИИ: что нейросеть улучшит за вечер, где она ошибается и когда без дизайнера не обойтись. Пошаговый пла…"
-    },
-    {
-      "title": "Блокировка сайтов в России: что делать, если ваш сайт недоступен",
-      "url": "https://blog.mkovalenko-web.ru/posts/blokirovka-saytov-v-rossii-chto-delat-esli-vash-sayt-nedostupen.html",
-      "image": "https://blog.mkovalenko-web.ru/og/blokirovka-saytov-v-rossii-chto-delat-esli-vash-sayt-nedostupen.png",
-      "category": "Бизнес и клиенты",
-      "categoryClass": "cat-business",
-      "date": "13 нояб. 2026",
-      "excerpt": "Блокировка сайтов в России в 2026 году: как понять, что случилось с вашим сайтом, что делать в первые часы и как не потерять заявки и клиен…"
     }
   ]
 }
