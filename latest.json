@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T08:58:15.412Z",
+  "updated": "2026-12-01T05:10:11.766Z",
   "posts": [
+    {
+      "title": "Как запустить сайт на Тильде в работу: домен, DNS и чек-лист",
+      "url": "https://blog.mkovalenko-web.ru/posts/kak-zapustit-sayt-na-tilde-v-rabotu-domen-dns-i-chek-list.html",
+      "image": "https://blog.mkovalenko-web.ru/og/kak-zapustit-sayt-na-tilde-v-rabotu-domen-dns-i-chek-list.png",
+      "category": "Инструменты и сервисы",
+      "categoryClass": "cat-tools",
+      "date": "1 дек. 2026",
+      "excerpt": "Как запустить сайт на Тильде в работу: тариф, домен, DNS и HTTPS, формы и аналитика. Сколько стоит домен и сайт в месяц и чек-лист перед ст…"
+    },
     {
       "title": "Как сделать дизайн мобильного приложения в Figma: план и референсы",
       "url": "https://blog.mkovalenko-web.ru/posts/dizayn-mobilnogo-prilozheniya-v-figma-s-chego-nachat-i-gde-brat-referensy.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-uiux",
       "date": "18 нояб. 2026",
       "excerpt": "Что такое форма обратной связи на сайте, какие поля оставить, где разместить и как оформить кнопку и согласие. Примеры для разных ниш и чек…"
-    },
-    {
-      "title": "Редизайн сайта с помощью ИИ: что сделает нейросеть, а что дизайнер",
-      "url": "https://blog.mkovalenko-web.ru/posts/redizayn-sayta-s-pomoschyu-ii-chto-sdelaet-neyroset-a-chto-dizayner.html",
-      "image": "https://blog.mkovalenko-web.ru/og/redizayn-sayta-s-pomoschyu-ii-chto-sdelaet-neyroset-a-chto-dizayner.png",
-      "category": "AI в дизайне",
-      "categoryClass": "cat-ai",
-      "date": "17 нояб. 2026",
-      "excerpt": "Как сделать редизайн сайта с помощью ИИ: что нейросеть улучшит за вечер, где она ошибается и когда без дизайнера не обойтись. Пошаговый пла…"
     }
   ]
 }
