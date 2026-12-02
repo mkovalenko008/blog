@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T05:10:11.766Z",
+  "updated": "2026-12-02T07:02:23.062Z",
   "posts": [
+    {
+      "title": "Сколько стоит дизайн презентации за слайд и как не переплатить",
+      "url": "https://blog.mkovalenko-web.ru/posts/skolko-stoit-dizayn-prezentatsii-za-slayd-i-kak-ne-pereplatit.html",
+      "image": "https://blog.mkovalenko-web.ru/og/skolko-stoit-dizayn-prezentatsii-za-slayd-i-kak-ne-pereplatit.png",
+      "category": "Бизнес и клиенты",
+      "categoryClass": "cat-business",
+      "date": "2 дек. 2026",
+      "excerpt": "Сколько стоит дизайн презентации за слайд, от чего зависит цена и как составить бриф, чтобы не переплатить. Примеры расчёта и чек-лист зака…"
+    },
     {
       "title": "Как запустить сайт на Тильде в работу: домен, DNS и чек-лист",
       "url": "https://blog.mkovalenko-web.ru/posts/kak-zapustit-sayt-na-tilde-v-rabotu-domen-dns-i-chek-list.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-tools",
       "date": "19 нояб. 2026",
       "excerpt": "Tilda robots.txt: как редактировать в настройках сайта, что закрыть, а что оставить открытым, чтобы сайт индексировался и попадал в ответы…"
-    },
-    {
-      "title": "Форма обратной связи на сайте: примеры, поля и расположение",
-      "url": "https://blog.mkovalenko-web.ru/posts/forma-obratnoy-svyazi-na-sayte-primery-polya-i-raspolozhenie.html",
-      "image": "https://blog.mkovalenko-web.ru/og/forma-obratnoy-svyazi-na-sayte-primery-polya-i-raspolozhenie.png",
-      "category": "UI/UX Практика",
-      "categoryClass": "cat-uiux",
-      "date": "18 нояб. 2026",
-      "excerpt": "Что такое форма обратной связи на сайте, какие поля оставить, где разместить и как оформить кнопку и согласие. Примеры для разных ниш и чек…"
     }
   ]
 }
