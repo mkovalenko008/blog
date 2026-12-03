@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T07:02:23.062Z",
+  "updated": "2026-12-03T11:44:33.262Z",
   "posts": [
+    {
+      "title": "ИИ для дизайна сайта: как использовать в работе и что отдать дизайнеру",
+      "url": "https://blog.mkovalenko-web.ru/posts/ii-dlya-dizayna-sayta-kak-ispolzovat-v-rabote-i-chto-otdat-dizayneru.html",
+      "image": "https://blog.mkovalenko-web.ru/og/ii-dlya-dizayna-sayta-kak-ispolzovat-v-rabote-i-chto-otdat-dizayneru.png",
+      "category": "AI в дизайне",
+      "categoryClass": "cat-ai",
+      "date": "3 дек. 2026",
+      "excerpt": "Как пользоваться ИИ для дизайна сайта: где нейросети экономят время, а где ломают конверсию. Что делегировать ИИ, а что оставить дизайнеру."
+    },
     {
       "title": "Сколько стоит дизайн презентации за слайд и как не переплатить",
       "url": "https://blog.mkovalenko-web.ru/posts/skolko-stoit-dizayn-prezentatsii-za-slayd-i-kak-ne-pereplatit.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-business",
       "date": "28 нояб. 2026",
       "excerpt": "Wildberries интернет-магазин для покупателей, но не для вашего бизнеса. Разбираем, зачем селлеру свой сайт, как его устроить и что показать…"
-    },
-    {
-      "title": "robots.txt в Tilda: как редактировать и что закрыть от роботов",
-      "url": "https://blog.mkovalenko-web.ru/posts/robots-txt-v-tilda-kak-redaktirovat-i-chto-zakryt-ot-robotov.html",
-      "image": "https://blog.mkovalenko-web.ru/og/robots-txt-v-tilda-kak-redaktirovat-i-chto-zakryt-ot-robotov.png",
-      "category": "Инструменты и сервисы",
-      "categoryClass": "cat-tools",
-      "date": "19 нояб. 2026",
-      "excerpt": "Tilda robots.txt: как редактировать в настройках сайта, что закрыть, а что оставить открытым, чтобы сайт индексировался и попадал в ответы…"
     }
   ]
 }
