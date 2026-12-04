@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T11:44:33.262Z",
+  "updated": "2026-12-04T18:07:37.148Z",
   "posts": [
+    {
+      "title": "Как сделать дизайн сайта в Figma: пошаговый разбор макета",
+      "url": "https://blog.mkovalenko-web.ru/posts/kak-sdelat-dizayn-sayta-v-figma-poshagovyy-razbor-maketa.html",
+      "image": "https://blog.mkovalenko-web.ru/og/kak-sdelat-dizayn-sayta-v-figma-poshagovyy-razbor-maketa.png",
+      "category": "UI/UX Практика",
+      "categoryClass": "cat-uiux",
+      "date": "4 дек. 2026",
+      "excerpt": "Как сделать дизайн сайта в Figma с нуля: сетка, типографика, цвета, компоненты, адаптив, проверка и передача в Tilda. Примеры и чек-лист."
+    },
     {
       "title": "ИИ для дизайна сайта: как использовать в работе и что отдать дизайнеру",
       "url": "https://blog.mkovalenko-web.ru/posts/ii-dlya-dizayna-sayta-kak-ispolzovat-v-rabote-i-chto-otdat-dizayneru.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-ai",
       "date": "29 нояб. 2026",
       "excerpt": "Что реально даёт бесплатная нейросеть для создания сайта по описанию: сайт-визитка за вечер, где ИИ ошибается и что доработать вручную."
-    },
-    {
-      "title": "Wildberries — интернет-магазин: почему не стоит жить только на нём",
-      "url": "https://blog.mkovalenko-web.ru/posts/wildberries-internet-magazin-pochemu-ne-stoit-zhit-tolko-na-nem.html",
-      "image": "https://blog.mkovalenko-web.ru/og/wildberries-internet-magazin-pochemu-ne-stoit-zhit-tolko-na-nem.png",
-      "category": "Бизнес и клиенты",
-      "categoryClass": "cat-business",
-      "date": "28 нояб. 2026",
-      "excerpt": "Wildberries интернет-магазин для покупателей, но не для вашего бизнеса. Разбираем, зачем селлеру свой сайт, как его устроить и что показать…"
     }
   ]
 }
