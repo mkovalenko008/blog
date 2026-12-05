@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T18:07:37.148Z",
+  "updated": "2026-12-05T02:27:20.110Z",
   "posts": [
+    {
+      "title": "Как передать сайт на Тильде другому пользователю: пошагово",
+      "url": "https://blog.mkovalenko-web.ru/posts/kak-peredat-sayt-na-tilde-drugomu-polzovatelyu-poshagovo.html",
+      "image": "https://blog.mkovalenko-web.ru/og/kak-peredat-sayt-na-tilde-drugomu-polzovatelyu-poshagovo.png",
+      "category": "Инструменты и сервисы",
+      "categoryClass": "cat-tools",
+      "date": "5 дек. 2026",
+      "excerpt": "Как передать сайт на Тильде другому пользователю или перенести на другой аккаунт: путь в настройках, ограничения, подготовка сайта и чек-ли…"
+    },
     {
       "title": "Как сделать дизайн сайта в Figma: пошаговый разбор макета",
       "url": "https://blog.mkovalenko-web.ru/posts/kak-sdelat-dizayn-sayta-v-figma-poshagovyy-razbor-maketa.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-uiux",
       "date": "30 нояб. 2026",
       "excerpt": "Как сделать дизайн мобильного приложения в Figma: пошаговый план, где искать референсы и примеры, как организовать файл и передать макеты р…"
-    },
-    {
-      "title": "Бесплатная нейросеть для создания сайта: что выйдет без дизайнера",
-      "url": "https://blog.mkovalenko-web.ru/posts/besplatnaya-neyroset-dlya-sozdaniya-sayta-chto-vyydet-bez-dizaynera.html",
-      "image": "https://blog.mkovalenko-web.ru/og/besplatnaya-neyroset-dlya-sozdaniya-sayta-chto-vyydet-bez-dizaynera.png",
-      "category": "AI в дизайне",
-      "categoryClass": "cat-ai",
-      "date": "29 нояб. 2026",
-      "excerpt": "Что реально даёт бесплатная нейросеть для создания сайта по описанию: сайт-визитка за вечер, где ИИ ошибается и что доработать вручную."
     }
   ]
 }
