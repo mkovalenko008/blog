@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05T02:27:20.110Z",
+  "updated": "2026-12-06T01:42:06.254Z",
   "posts": [
+    {
+      "title": "Сайт под ключ: что входит в услугу и как проверить подрядчика",
+      "url": "https://blog.mkovalenko-web.ru/posts/sayt-pod-klyuch-chto-vhodit-v-uslugu-i-kak-proverit-podryadchika.html",
+      "image": "https://blog.mkovalenko-web.ru/og/sayt-pod-klyuch-chto-vhodit-v-uslugu-i-kak-proverit-podryadchika.png",
+      "category": "Бизнес и клиенты",
+      "categoryClass": "cat-business",
+      "date": "6 дек. 2026",
+      "excerpt": "Сайт под ключ — что это, из каких этапов состоит, что в него не входит и как проверить исполнителя перед заказом. Чек-лист дизайнера."
+    },
     {
       "title": "Как передать сайт на Тильде другому пользователю: пошагово",
       "url": "https://blog.mkovalenko-web.ru/posts/kak-peredat-sayt-na-tilde-drugomu-polzovatelyu-poshagovo.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-tools",
       "date": "1 дек. 2026",
       "excerpt": "Как запустить сайт на Тильде в работу: тариф, домен, DNS и HTTPS, формы и аналитика. Сколько стоит домен и сайт в месяц и чек-лист перед ст…"
-    },
-    {
-      "title": "Как сделать дизайн мобильного приложения в Figma: план и референсы",
-      "url": "https://blog.mkovalenko-web.ru/posts/dizayn-mobilnogo-prilozheniya-v-figma-s-chego-nachat-i-gde-brat-referensy.html",
-      "image": "https://blog.mkovalenko-web.ru/og/dizayn-mobilnogo-prilozheniya-v-figma-s-chego-nachat-i-gde-brat-referensy.png",
-      "category": "UI/UX Практика",
-      "categoryClass": "cat-uiux",
-      "date": "30 нояб. 2026",
-      "excerpt": "Как сделать дизайн мобильного приложения в Figma: пошаговый план, где искать референсы и примеры, как организовать файл и передать макеты р…"
     }
   ]
 }
