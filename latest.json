@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T01:42:06.254Z",
+  "updated": "2026-12-07T01:53:28.091Z",
   "posts": [
+    {
+      "title": "Нейросеть для создания сайта на WordPress и HTML/CSS: что проверять",
+      "url": "https://blog.mkovalenko-web.ru/posts/neyroset-dlya-sozdaniya-sayta-na-wordpress-i-html-css-chto-proveryat.html",
+      "image": "https://blog.mkovalenko-web.ru/og/neyroset-dlya-sozdaniya-sayta-na-wordpress-i-html-css-chto-proveryat.png",
+      "category": "AI в дизайне",
+      "categoryClass": "cat-ai",
+      "date": "7 дек. 2026",
+      "excerpt": "Как использовать нейросеть для сайта на WordPress и HTML/CSS: как ставить задачу, что она делает плохо и по какому чек-листу проверять вёрс…"
+    },
     {
       "title": "Сайт под ключ: что входит в услугу и как проверить подрядчика",
       "url": "https://blog.mkovalenko-web.ru/posts/sayt-pod-klyuch-chto-vhodit-v-uslugu-i-kak-proverit-podryadchika.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-business",
       "date": "2 дек. 2026",
       "excerpt": "Сколько стоит дизайн презентации за слайд, от чего зависит цена и как составить бриф, чтобы не переплатить. Примеры расчёта и чек-лист зака…"
-    },
-    {
-      "title": "Как запустить сайт на Тильде в работу: домен, DNS и чек-лист",
-      "url": "https://blog.mkovalenko-web.ru/posts/kak-zapustit-sayt-na-tilde-v-rabotu-domen-dns-i-chek-list.html",
-      "image": "https://blog.mkovalenko-web.ru/og/kak-zapustit-sayt-na-tilde-v-rabotu-domen-dns-i-chek-list.png",
-      "category": "Инструменты и сервисы",
-      "categoryClass": "cat-tools",
-      "date": "1 дек. 2026",
-      "excerpt": "Как запустить сайт на Тильде в работу: тариф, домен, DNS и HTTPS, формы и аналитика. Сколько стоит домен и сайт в месяц и чек-лист перед ст…"
     }
   ]
 }
