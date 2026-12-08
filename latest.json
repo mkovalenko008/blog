@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T08:53:56.202Z",
+  "updated": "2026-12-08T03:50:42.177Z",
   "posts": [
+    {
+      "title": "Правила инфографики для маркетплейсов: как не потерять продажи",
+      "url": "https://blog.mkovalenko-web.ru/posts/pravila-infografiki-dlya-marketpleysov-kak-ne-poteryat-prodazhi.html",
+      "image": "https://blog.mkovalenko-web.ru/og/pravila-infografiki-dlya-marketpleysov-kak-ne-poteryat-prodazhi.png",
+      "category": "UI/UX Практика",
+      "categoryClass": "cat-uiux",
+      "date": "8 дек. 2026",
+      "excerpt": "Правила инфографики для маркетплейсов и карточек товара: что менять на слайдах, как расставить текст, какие ошибки стоят продаж. Чек-лист д…"
+    },
     {
       "title": "Нейросеть для создания сайта на WordPress и HTML/CSS: что проверять",
       "url": "https://blog.mkovalenko-web.ru/posts/neyroset-dlya-sozdaniya-sayta-na-wordpress-i-html-css-chto-proveryat.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-ai",
       "date": "3 дек. 2026",
       "excerpt": "Как пользоваться ИИ для дизайна сайта: где нейросети экономят время, а где ломают конверсию. Что делегировать ИИ, а что оставить дизайнеру."
-    },
-    {
-      "title": "Сколько стоит дизайн презентации за слайд и как не переплатить",
-      "url": "https://blog.mkovalenko-web.ru/posts/skolko-stoit-dizayn-prezentatsii-za-slayd-i-kak-ne-pereplatit.html",
-      "image": "https://blog.mkovalenko-web.ru/og/skolko-stoit-dizayn-prezentatsii-za-slayd-i-kak-ne-pereplatit.png",
-      "category": "Бизнес и клиенты",
-      "categoryClass": "cat-business",
-      "date": "2 дек. 2026",
-      "excerpt": "Сколько стоит дизайн презентации за слайд, от чего зависит цена и как составить бриф, чтобы не переплатить. Примеры расчёта и чек-лист зака…"
     }
   ]
 }
