@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T03:50:42.177Z",
+  "updated": "2026-12-09T01:01:09.531Z",
   "posts": [
+    {
+      "title": "Тильда или Таплинк: что выбрать для сайта и когда визитки мало",
+      "url": "https://blog.mkovalenko-web.ru/posts/tilda-ili-taplink-chto-vybrat-dlya-sayta-i-kogda-vizitki-malo.html",
+      "image": "https://blog.mkovalenko-web.ru/og/tilda-ili-taplink-chto-vybrat-dlya-sayta-i-kogda-vizitki-malo.png",
+      "category": "Инструменты и сервисы",
+      "categoryClass": "cat-tools",
+      "date": "9 дек. 2026",
+      "excerpt": "Тильда или Таплинк — что выбрать для бизнеса. Разбираем по задачам, блокам и конверсии, когда визитка в Таплинке не хватит и при чём тут Fi…"
+    },
     {
       "title": "Правила инфографики для маркетплейсов: как не потерять продажи",
       "url": "https://blog.mkovalenko-web.ru/posts/pravila-infografiki-dlya-marketpleysov-kak-ne-poteryat-prodazhi.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-uiux",
       "date": "4 дек. 2026",
       "excerpt": "Как сделать дизайн сайта в Figma с нуля: сетка, типографика, цвета, компоненты, адаптив, проверка и передача в Tilda. Примеры и чек-лист."
-    },
-    {
-      "title": "ИИ для дизайна сайта: как использовать в работе и что отдать дизайнеру",
-      "url": "https://blog.mkovalenko-web.ru/posts/ii-dlya-dizayna-sayta-kak-ispolzovat-v-rabote-i-chto-otdat-dizayneru.html",
-      "image": "https://blog.mkovalenko-web.ru/og/ii-dlya-dizayna-sayta-kak-ispolzovat-v-rabote-i-chto-otdat-dizayneru.png",
-      "category": "AI в дизайне",
-      "categoryClass": "cat-ai",
-      "date": "3 дек. 2026",
-      "excerpt": "Как пользоваться ИИ для дизайна сайта: где нейросети экономят время, а где ломают конверсию. Что делегировать ИИ, а что оставить дизайнеру."
     }
   ]
 }
