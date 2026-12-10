@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T01:01:09.531Z",
+  "updated": "2026-12-10T00:12:14.776Z",
   "posts": [
+    {
+      "title": "Заказать сайт-визитку для бизнеса: что входит, сроки, цена",
+      "url": "https://blog.mkovalenko-web.ru/posts/zakazat-sayt-vizitku-dlya-biznesa-chto-vhodit-sroki-tsena.html",
+      "image": "https://blog.mkovalenko-web.ru/og/zakazat-sayt-vizitku-dlya-biznesa-chto-vhodit-sroki-tsena.png",
+      "category": "Бизнес и клиенты",
+      "categoryClass": "cat-business",
+      "date": "10 дек. 2026",
+      "excerpt": "Хотите заказать сайт-визитку? Рассказываю, что входит в работу, сколько она занимает, из чего складывается цена и как не переплатить."
+    },
     {
       "title": "Тильда или Таплинк: что выбрать для сайта и когда визитки мало",
       "url": "https://blog.mkovalenko-web.ru/posts/tilda-ili-taplink-chto-vybrat-dlya-sayta-i-kogda-vizitki-malo.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-tools",
       "date": "5 дек. 2026",
       "excerpt": "Как передать сайт на Тильде другому пользователю или перенести на другой аккаунт: путь в настройках, ограничения, подготовка сайта и чек-ли…"
-    },
-    {
-      "title": "Как сделать дизайн сайта в Figma: пошаговый разбор макета",
-      "url": "https://blog.mkovalenko-web.ru/posts/kak-sdelat-dizayn-sayta-v-figma-poshagovyy-razbor-maketa.html",
-      "image": "https://blog.mkovalenko-web.ru/og/kak-sdelat-dizayn-sayta-v-figma-poshagovyy-razbor-maketa.png",
-      "category": "UI/UX Практика",
-      "categoryClass": "cat-uiux",
-      "date": "4 дек. 2026",
-      "excerpt": "Как сделать дизайн сайта в Figma с нуля: сетка, типографика, цвета, компоненты, адаптив, проверка и передача в Tilda. Примеры и чек-лист."
     }
   ]
 }
