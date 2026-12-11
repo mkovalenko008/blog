@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T00:12:14.776Z",
+  "updated": "2026-12-11T02:44:40.424Z",
   "posts": [
+    {
+      "title": "Как ChatGPT выбирает источники и как оформить сайт под него",
+      "url": "https://blog.mkovalenko-web.ru/posts/kak-chatgpt-vybiraet-istochniki-i-kak-oformit-sayt-pod-nego.html",
+      "image": "https://blog.mkovalenko-web.ru/og/kak-chatgpt-vybiraet-istochniki-i-kak-oformit-sayt-pod-nego.png",
+      "category": "AI в дизайне",
+      "categoryClass": "cat-ai",
+      "date": "11 дек. 2026",
+      "excerpt": "Как ChatGPT выбирает источники для ответов, какие роботы OpenAI открыть в robots.txt и как оформить страницы на Tilda, чтобы нейросети цити…"
+    },
     {
       "title": "Заказать сайт-визитку для бизнеса: что входит, сроки, цена",
       "url": "https://blog.mkovalenko-web.ru/posts/zakazat-sayt-vizitku-dlya-biznesa-chto-vhodit-sroki-tsena.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-business",
       "date": "6 дек. 2026",
       "excerpt": "Сайт под ключ — что это, из каких этапов состоит, что в него не входит и как проверить исполнителя перед заказом. Чек-лист дизайнера."
-    },
-    {
-      "title": "Как передать сайт на Тильде другому пользователю: пошагово",
-      "url": "https://blog.mkovalenko-web.ru/posts/kak-peredat-sayt-na-tilde-drugomu-polzovatelyu-poshagovo.html",
-      "image": "https://blog.mkovalenko-web.ru/og/kak-peredat-sayt-na-tilde-drugomu-polzovatelyu-poshagovo.png",
-      "category": "Инструменты и сервисы",
-      "categoryClass": "cat-tools",
-      "date": "5 дек. 2026",
-      "excerpt": "Как передать сайт на Тильде другому пользователю или перенести на другой аккаунт: путь в настройках, ограничения, подготовка сайта и чек-ли…"
     }
   ]
 }
