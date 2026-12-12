@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T02:44:40.424Z",
+  "updated": "2026-12-12T02:35:50.451Z",
   "posts": [
+    {
+      "title": "Мобильная версия сайта: размеры экрана и проверка на ПК",
+      "url": "https://blog.mkovalenko-web.ru/posts/mobilnaya-versiya-sayta-razmery-ekrana-i-proverka-na-pk.html",
+      "image": "https://blog.mkovalenko-web.ru/og/mobilnaya-versiya-sayta-razmery-ekrana-i-proverka-na-pk.png",
+      "category": "UI/UX Практика",
+      "categoryClass": "cat-uiux",
+      "date": "12 дек. 2026",
+      "excerpt": "Мобильная версия сайта: какие размеры экрана учитывать (320–430 px и планшеты), как открыть её на компьютере и что проверить до запуска."
+    },
     {
       "title": "Как ChatGPT выбирает источники и как оформить сайт под него",
       "url": "https://blog.mkovalenko-web.ru/posts/kak-chatgpt-vybiraet-istochniki-i-kak-oformit-sayt-pod-nego.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-ai",
       "date": "7 дек. 2026",
       "excerpt": "Как использовать нейросеть для сайта на WordPress и HTML/CSS: как ставить задачу, что она делает плохо и по какому чек-листу проверять вёрс…"
-    },
-    {
-      "title": "Сайт под ключ: что входит в услугу и как проверить подрядчика",
-      "url": "https://blog.mkovalenko-web.ru/posts/sayt-pod-klyuch-chto-vhodit-v-uslugu-i-kak-proverit-podryadchika.html",
-      "image": "https://blog.mkovalenko-web.ru/og/sayt-pod-klyuch-chto-vhodit-v-uslugu-i-kak-proverit-podryadchika.png",
-      "category": "Бизнес и клиенты",
-      "categoryClass": "cat-business",
-      "date": "6 дек. 2026",
-      "excerpt": "Сайт под ключ — что это, из каких этапов состоит, что в него не входит и как проверить исполнителя перед заказом. Чек-лист дизайнера."
     }
   ]
 }
