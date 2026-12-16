@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T06:48:32.318Z",
+  "updated": "2026-12-16T04:25:12.838Z",
   "posts": [
+    {
+      "title": "Нейросеть для сайта-визитки: как описать задачу и получить результат",
+      "url": "https://blog.mkovalenko-web.ru/posts/neyroset-dlya-sayta-vizitki-kak-opisat-zadachu-i-poluchit-rezultat.html",
+      "image": "https://blog.mkovalenko-web.ru/og/neyroset-dlya-sayta-vizitki-kak-opisat-zadachu-i-poluchit-rezultat.png",
+      "category": "AI в дизайне",
+      "categoryClass": "cat-ai",
+      "date": "16 дек. 2026",
+      "excerpt": "Как работает нейросеть для создания сайта визитки по описанию: шаблон ТЗ, примеры промптов, проверка результата и типичные ошибки генерации."
+    },
     {
       "title": "Как убрать «Made on Tilda» с сайта: инструкция и условия",
       "url": "https://blog.mkovalenko-web.ru/posts/kak-ubrat-made-on-tilda-s-sayta-instruktsiya-i-usloviya.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-ai",
       "date": "11 дек. 2026",
       "excerpt": "Как ChatGPT выбирает источники для ответов, какие роботы OpenAI открыть в robots.txt и как оформить страницы на Tilda, чтобы нейросети цити…"
-    },
-    {
-      "title": "Заказать сайт-визитку для бизнеса: что входит, сроки, цена",
-      "url": "https://blog.mkovalenko-web.ru/posts/zakazat-sayt-vizitku-dlya-biznesa-chto-vhodit-sroki-tsena.html",
-      "image": "https://blog.mkovalenko-web.ru/og/zakazat-sayt-vizitku-dlya-biznesa-chto-vhodit-sroki-tsena.png",
-      "category": "Бизнес и клиенты",
-      "categoryClass": "cat-business",
-      "date": "10 дек. 2026",
-      "excerpt": "Хотите заказать сайт-визитку? Рассказываю, что входит в работу, сколько она занимает, из чего складывается цена и как не переплатить."
     }
   ]
 }
