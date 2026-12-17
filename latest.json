@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T04:25:12.838Z",
+  "updated": "2026-12-17T01:25:51.910Z",
   "posts": [
+    {
+      "title": "Дизайн интернет-магазина: что влияет на продажи в карточке и корзине",
+      "url": "https://blog.mkovalenko-web.ru/posts/dizayn-internet-magazina-chto-vliyaet-na-prodazhi-v-kartochke-i-korzine.html",
+      "image": "https://blog.mkovalenko-web.ru/og/dizayn-internet-magazina-chto-vliyaet-na-prodazhi-v-kartochke-i-korzine.png",
+      "category": "UI/UX Практика",
+      "categoryClass": "cat-uiux",
+      "date": "17 дек. 2026",
+      "excerpt": "Как устроить дизайн интернет-магазина, чтобы он продавал: каталог, фильтры, карточка товара, корзина, мобильная версия, плоский дизайн и че…"
+    },
     {
       "title": "Нейросеть для сайта-визитки: как описать задачу и получить результат",
       "url": "https://blog.mkovalenko-web.ru/posts/neyroset-dlya-sayta-vizitki-kak-opisat-zadachu-i-poluchit-rezultat.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-uiux",
       "date": "12 дек. 2026",
       "excerpt": "Мобильная версия сайта: какие размеры экрана учитывать (320–430 px и планшеты), как открыть её на компьютере и что проверить до запуска."
-    },
-    {
-      "title": "Как ChatGPT выбирает источники и как оформить сайт под него",
-      "url": "https://blog.mkovalenko-web.ru/posts/kak-chatgpt-vybiraet-istochniki-i-kak-oformit-sayt-pod-nego.html",
-      "image": "https://blog.mkovalenko-web.ru/og/kak-chatgpt-vybiraet-istochniki-i-kak-oformit-sayt-pod-nego.png",
-      "category": "AI в дизайне",
-      "categoryClass": "cat-ai",
-      "date": "11 дек. 2026",
-      "excerpt": "Как ChatGPT выбирает источники для ответов, какие роботы OpenAI открыть в robots.txt и как оформить страницы на Tilda, чтобы нейросети цити…"
     }
   ]
 }
