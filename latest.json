@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T01:25:51.910Z",
+  "updated": "2026-12-18T15:51:10.873Z",
   "posts": [
+    {
+      "title": "Как сделать красивый дизайн презентации в PowerPoint без дизайнера",
+      "url": "https://blog.mkovalenko-web.ru/posts/kak-sdelat-krasivyy-dizayn-prezentatsii-v-powerpoint-bez-dizaynera.html",
+      "image": "https://blog.mkovalenko-web.ru/og/kak-sdelat-krasivyy-dizayn-prezentatsii-v-powerpoint-bez-dizaynera.png",
+      "category": "Инструменты и сервисы",
+      "categoryClass": "cat-tools",
+      "date": "18 дек. 2026",
+      "excerpt": "Как сделать красивый дизайн презентации в PowerPoint: настройка образца слайдов, шрифтов, цветов и сетки. Пошаговая инструкция и чек-лист."
+    },
     {
       "title": "Дизайн интернет-магазина: что влияет на продажи в карточке и корзине",
       "url": "https://blog.mkovalenko-web.ru/posts/dizayn-internet-magazina-chto-vliyaet-na-prodazhi-v-kartochke-i-korzine.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-ai",
       "date": "13 дек. 2026",
       "excerpt": "Как работает Figma AI для генерации интерфейсов: промпты, Figma Make и агент, где макет ломается и что доработать руками перед передачей в…"
-    },
-    {
-      "title": "Мобильная версия сайта: размеры экрана и проверка на ПК",
-      "url": "https://blog.mkovalenko-web.ru/posts/mobilnaya-versiya-sayta-razmery-ekrana-i-proverka-na-pk.html",
-      "image": "https://blog.mkovalenko-web.ru/og/mobilnaya-versiya-sayta-razmery-ekrana-i-proverka-na-pk.png",
-      "category": "UI/UX Практика",
-      "categoryClass": "cat-uiux",
-      "date": "12 дек. 2026",
-      "excerpt": "Мобильная версия сайта: какие размеры экрана учитывать (320–430 px и планшеты), как открыть её на компьютере и что проверить до запуска."
     }
   ]
 }
