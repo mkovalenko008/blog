@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T15:51:10.873Z",
+  "updated": "2026-12-19T15:03:52.330Z",
   "posts": [
+    {
+      "title": "Блокировка Claude в России: чем заменить нейросеть в дизайне",
+      "url": "https://blog.mkovalenko-web.ru/posts/blokirovka-claude-v-rossii-chem-zamenit-neyroset-v-dizayne.html",
+      "image": "https://blog.mkovalenko-web.ru/og/blokirovka-claude-v-rossii-chem-zamenit-neyroset-v-dizayne.png",
+      "category": "AI в дизайне",
+      "categoryClass": "cat-ai",
+      "date": "19 дек. 2026",
+      "excerpt": "Что известно о массовой блокировке Claude, как она бьёт по дизайн-процессу и как перестроить работу над сайтом, чтобы не зависеть от одной…"
+    },
     {
       "title": "Как сделать красивый дизайн презентации в PowerPoint без дизайнера",
       "url": "https://blog.mkovalenko-web.ru/posts/kak-sdelat-krasivyy-dizayn-prezentatsii-v-powerpoint-bez-dizaynera.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-uiux",
       "date": "14 дек. 2026",
       "excerpt": "Как улучшить дизайн сайта без полного редизайна: 10 правок первого экрана, форм, кнопок, текста и мобильной версии. Плюс чек-лист и ответ,…"
-    },
-    {
-      "title": "Figma AI генератор интерфейсов: макет из текста и что дорабатывать",
-      "url": "https://blog.mkovalenko-web.ru/posts/figma-ai-generator-interfeysov-maket-iz-teksta-i-chto-dorabatyvat.html",
-      "image": "https://blog.mkovalenko-web.ru/og/figma-ai-generator-interfeysov-maket-iz-teksta-i-chto-dorabatyvat.png",
-      "category": "AI в дизайне",
-      "categoryClass": "cat-ai",
-      "date": "13 дек. 2026",
-      "excerpt": "Как работает Figma AI для генерации интерфейсов: промпты, Figma Make и агент, где макет ломается и что доработать руками перед передачей в…"
     }
   ]
 }
