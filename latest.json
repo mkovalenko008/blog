@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-19T15:03:52.330Z",
+  "updated": "2026-12-20T15:18:54.059Z",
   "posts": [
+    {
+      "title": "Почему сайт не приносит заявки: разбор по шагам",
+      "url": "https://blog.mkovalenko-web.ru/posts/pochemu-sayt-ne-prinosit-zayavki-razbor-po-shagam.html",
+      "image": "https://blog.mkovalenko-web.ru/og/pochemu-sayt-ne-prinosit-zayavki-razbor-po-shagam.png",
+      "category": "UI/UX Практика",
+      "categoryClass": "cat-uiux",
+      "date": "20 дек. 2026",
+      "excerpt": "Почему сайт не приносит заявки и как это проверить. Разбор сайта глазами маркетолога и дизайнера: трафик, первый экран, доверие, формы, моб…"
+    },
     {
       "title": "Блокировка Claude в России: чем заменить нейросеть в дизайне",
       "url": "https://blog.mkovalenko-web.ru/posts/blokirovka-claude-v-rossii-chem-zamenit-neyroset-v-dizayne.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-tools",
       "date": "15 дек. 2026",
       "excerpt": "Как убрать Made on Tilda внизу страницы: какой тариф нужен, где в настройках отключить значок, что проверить после публикации и как оформит…"
-    },
-    {
-      "title": "Как улучшить дизайн сайта: 10 правок, которые дают больше заявок",
-      "url": "https://blog.mkovalenko-web.ru/posts/kak-uluchshit-dizayn-sayta-10-pravok-kotorye-dayut-bolshe-zayavok.html",
-      "image": "https://blog.mkovalenko-web.ru/og/kak-uluchshit-dizayn-sayta-10-pravok-kotorye-dayut-bolshe-zayavok.png",
-      "category": "UI/UX Практика",
-      "categoryClass": "cat-uiux",
-      "date": "14 дек. 2026",
-      "excerpt": "Как улучшить дизайн сайта без полного редизайна: 10 правок первого экрана, форм, кнопок, текста и мобильной версии. Плюс чек-лист и ответ,…"
     }
   ]
 }
