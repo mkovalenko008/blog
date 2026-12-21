@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T06:12:24.436Z",
+  "updated": "2026-12-21T19:11:13.616Z",
   "posts": [
+    {
+      "title": "Сколько стоит сайт на Тильде в месяц и домен в год: тарифы и расходы",
+      "url": "https://blog.mkovalenko-web.ru/posts/skolko-stoit-sayt-na-tilde-v-mesyats-i-domen-v-god-tarify-i-rashody.html",
+      "image": "https://blog.mkovalenko-web.ru/og/skolko-stoit-sayt-na-tilde-v-mesyats-i-domen-v-god-tarify-i-rashody.png",
+      "category": "Инструменты и сервисы",
+      "categoryClass": "cat-tools",
+      "date": "21 дек. 2026",
+      "excerpt": "Сколько стоит сайт на Тильде в месяц, сколько домен в год, какие расходы скрыты и кому что платить, если сайт делает дизайнер. Разбор с при…"
+    },
     {
       "title": "Почему сайт не приносит заявки: разбор по шагам",
       "url": "https://blog.mkovalenko-web.ru/posts/pochemu-sayt-ne-prinosit-zayavki-razbor-po-shagam.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-ai",
       "date": "16 дек. 2026",
       "excerpt": "Как работает нейросеть для создания сайта визитки по описанию: шаблон ТЗ, примеры промптов, проверка результата и типичные ошибки генерации."
-    },
-    {
-      "title": "Как убрать «Made on Tilda» с сайта: инструкция и условия",
-      "url": "https://blog.mkovalenko-web.ru/posts/kak-ubrat-made-on-tilda-s-sayta-instruktsiya-i-usloviya.html",
-      "image": "https://blog.mkovalenko-web.ru/og/kak-ubrat-made-on-tilda-s-sayta-instruktsiya-i-usloviya.png",
-      "category": "Инструменты и сервисы",
-      "categoryClass": "cat-tools",
-      "date": "15 дек. 2026",
-      "excerpt": "Как убрать Made on Tilda внизу страницы: какой тариф нужен, где в настройках отключить значок, что проверить после публикации и как оформит…"
     }
   ]
 }
