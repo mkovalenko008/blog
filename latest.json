@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T19:11:13.616Z",
+  "updated": "2026-12-22T02:09:21.116Z",
   "posts": [
+    {
+      "title": "Нейросети для бизнеса: что отдать ИИ, а что оставить дизайнеру",
+      "url": "https://blog.mkovalenko-web.ru/posts/neyroseti-dlya-biznesa-chto-otdat-ii-a-chto-ostavit-dizayneru.html",
+      "image": "https://blog.mkovalenko-web.ru/og/neyroseti-dlya-biznesa-chto-otdat-ii-a-chto-ostavit-dizayneru.png",
+      "category": "AI в дизайне",
+      "categoryClass": "cat-ai",
+      "date": "22 дек. 2026",
+      "excerpt": "Нейросети для бизнеса: как использовать их для сайта, презентаций, визуала и SMM, где они ускоряют работу, а где без дизайнера не обойтись."
+    },
     {
       "title": "Сколько стоит сайт на Тильде в месяц и домен в год: тарифы и расходы",
       "url": "https://blog.mkovalenko-web.ru/posts/skolko-stoit-sayt-na-tilde-v-mesyats-i-domen-v-god-tarify-i-rashody.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-uiux",
       "date": "17 дек. 2026",
       "excerpt": "Как устроить дизайн интернет-магазина, чтобы он продавал: каталог, фильтры, карточка товара, корзина, мобильная версия, плоский дизайн и че…"
-    },
-    {
-      "title": "Нейросеть для сайта-визитки: как описать задачу и получить результат",
-      "url": "https://blog.mkovalenko-web.ru/posts/neyroset-dlya-sayta-vizitki-kak-opisat-zadachu-i-poluchit-rezultat.html",
-      "image": "https://blog.mkovalenko-web.ru/og/neyroset-dlya-sayta-vizitki-kak-opisat-zadachu-i-poluchit-rezultat.png",
-      "category": "AI в дизайне",
-      "categoryClass": "cat-ai",
-      "date": "16 дек. 2026",
-      "excerpt": "Как работает нейросеть для создания сайта визитки по описанию: шаблон ТЗ, примеры промптов, проверка результата и типичные ошибки генерации."
     }
   ]
 }
