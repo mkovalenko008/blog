@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T02:09:21.116Z",
+  "updated": "2026-12-23T00:29:14.715Z",
   "posts": [
+    {
+      "title": "UX-дизайн простыми словами: что это и как влияет на заявки",
+      "url": "https://blog.mkovalenko-web.ru/posts/ux-dizayn-prostymi-slovami-chto-eto-i-kak-vliyaet-na-zayavki.html",
+      "image": "https://blog.mkovalenko-web.ru/og/ux-dizayn-prostymi-slovami-chto-eto-i-kak-vliyaet-na-zayavki.png",
+      "category": "UI/UX Практика",
+      "categoryClass": "cat-uiux",
+      "date": "23 дек. 2026",
+      "excerpt": "UX-дизайн это простыми словами: как сайт помогает человеку найти нужное и оставить заявку. Разбор экранов, ошибок и чеклист для вашего сайт…"
+    },
     {
       "title": "Нейросети для бизнеса: что отдать ИИ, а что оставить дизайнеру",
       "url": "https://blog.mkovalenko-web.ru/posts/neyroseti-dlya-biznesa-chto-otdat-ii-a-chto-ostavit-dizayneru.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-tools",
       "date": "18 дек. 2026",
       "excerpt": "Как сделать красивый дизайн презентации в PowerPoint: настройка образца слайдов, шрифтов, цветов и сетки. Пошаговая инструкция и чек-лист."
-    },
-    {
-      "title": "Дизайн интернет-магазина: что влияет на продажи в карточке и корзине",
-      "url": "https://blog.mkovalenko-web.ru/posts/dizayn-internet-magazina-chto-vliyaet-na-prodazhi-v-kartochke-i-korzine.html",
-      "image": "https://blog.mkovalenko-web.ru/og/dizayn-internet-magazina-chto-vliyaet-na-prodazhi-v-kartochke-i-korzine.png",
-      "category": "UI/UX Практика",
-      "categoryClass": "cat-uiux",
-      "date": "17 дек. 2026",
-      "excerpt": "Как устроить дизайн интернет-магазина, чтобы он продавал: каталог, фильтры, карточка товара, корзина, мобильная версия, плоский дизайн и че…"
     }
   ]
 }
