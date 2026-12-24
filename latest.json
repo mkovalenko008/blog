@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T00:29:14.715Z",
+  "updated": "2026-12-24T00:20:47.278Z",
   "posts": [
+    {
+      "title": "Сайт на Тильде: примеры, отзывы и ограничения до заказа",
+      "url": "https://blog.mkovalenko-web.ru/posts/sayt-na-tilde-primery-otzyvy-i-ogranicheniya-do-zakaza.html",
+      "image": "https://blog.mkovalenko-web.ru/og/sayt-na-tilde-primery-otzyvy-i-ogranicheniya-do-zakaza.png",
+      "category": "Инструменты и сервисы",
+      "categoryClass": "cat-tools",
+      "date": "24 дек. 2026",
+      "excerpt": "Что такое сайт на Тильде, какие бывают примеры, что пишут в отзывах и какие ограничения платформы стоит знать до заказа. Взгляд веб-дизайне…"
+    },
     {
       "title": "UX-дизайн простыми словами: что это и как влияет на заявки",
       "url": "https://blog.mkovalenko-web.ru/posts/ux-dizayn-prostymi-slovami-chto-eto-i-kak-vliyaet-na-zayavki.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-ai",
       "date": "19 дек. 2026",
       "excerpt": "Что известно о массовой блокировке Claude, как она бьёт по дизайн-процессу и как перестроить работу над сайтом, чтобы не зависеть от одной…"
-    },
-    {
-      "title": "Как сделать красивый дизайн презентации в PowerPoint без дизайнера",
-      "url": "https://blog.mkovalenko-web.ru/posts/kak-sdelat-krasivyy-dizayn-prezentatsii-v-powerpoint-bez-dizaynera.html",
-      "image": "https://blog.mkovalenko-web.ru/og/kak-sdelat-krasivyy-dizayn-prezentatsii-v-powerpoint-bez-dizaynera.png",
-      "category": "Инструменты и сервисы",
-      "categoryClass": "cat-tools",
-      "date": "18 дек. 2026",
-      "excerpt": "Как сделать красивый дизайн презентации в PowerPoint: настройка образца слайдов, шрифтов, цветов и сетки. Пошаговая инструкция и чек-лист."
     }
   ]
 }
