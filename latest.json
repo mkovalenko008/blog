@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T00:20:47.278Z",
+  "updated": "2026-12-25T00:14:52.821Z",
   "posts": [
+    {
+      "title": "Figma AI agent: что умеет ИИ-агент в макетах и можно ли ему доверять",
+      "url": "https://blog.mkovalenko-web.ru/posts/figma-ai-agent-chto-umeet-ii-agent-v-maketah-i-mozhno-li-emu-doveryat.html",
+      "image": "https://blog.mkovalenko-web.ru/og/figma-ai-agent-chto-umeet-ii-agent-v-maketah-i-mozhno-li-emu-doveryat.png",
+      "category": "AI в дизайне",
+      "categoryClass": "cat-ai",
+      "date": "25 дек. 2026",
+      "excerpt": "Разбираем Figma AI agent: что он делает с макетами, где ошибается, как его настроить и какие задачи дизайнера пока нельзя отдавать ИИ."
+    },
     {
       "title": "Сайт на Тильде: примеры, отзывы и ограничения до заказа",
       "url": "https://blog.mkovalenko-web.ru/posts/sayt-na-tilde-primery-otzyvy-i-ogranicheniya-do-zakaza.html",
@@ -45,15 +54,6 @@
       "categoryClass": "cat-uiux",
       "date": "20 дек. 2026",
       "excerpt": "Почему сайт не приносит заявки и как это проверить. Разбор сайта глазами маркетолога и дизайнера: трафик, первый экран, доверие, формы, моб…"
-    },
-    {
-      "title": "Блокировка Claude в России: чем заменить нейросеть в дизайне",
-      "url": "https://blog.mkovalenko-web.ru/posts/blokirovka-claude-v-rossii-chem-zamenit-neyroset-v-dizayne.html",
-      "image": "https://blog.mkovalenko-web.ru/og/blokirovka-claude-v-rossii-chem-zamenit-neyroset-v-dizayne.png",
-      "category": "AI в дизайне",
-      "categoryClass": "cat-ai",
-      "date": "19 дек. 2026",
-      "excerpt": "Что известно о массовой блокировке Claude, как она бьёт по дизайн-процессу и как перестроить работу над сайтом, чтобы не зависеть от одной…"
     }
   ]
 }
